@@ -12,6 +12,6 @@
 ## Description
 _Summons a Barakoana Spirit pack to fight for you. The spirits will disappear after 45 seconds or if they are killed._
 ## Trivia
-Barakoa spirits have the same stats as their living counterparts, except they can't drop any items or experience when slain.
-Barakoana stays near the caster and focuses the same target as their master.
+* Barakoa spirits have the same stats as their living counterparts, except they can't drop any items or experience when slain.
+* Barakoana stays near the caster and focuses the same target as their master.
 
