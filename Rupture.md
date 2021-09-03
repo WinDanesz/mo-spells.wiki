@@ -4,8 +4,8 @@
 | Element | Earth |
 | Type | Attack |
 | Mana Cost | 80 |
-| Continuous | Yes |
-| Cast by wizards | No |
+| Continuous | No |
+| Cast by wizards | Yes |
 | Cast by dispensers | No |
 | ID | `mospells:rupture` |
 | First appeared in | Mo' Spells 1.0.0 |
