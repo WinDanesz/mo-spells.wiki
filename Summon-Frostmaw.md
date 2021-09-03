@@ -1,4 +1,4 @@
-| Summon Frostmaw |![](https://github.com/WinDanesz/mo-spells/blob/1.12.2/src/main/resources/assets/mospells/textures/spells/mospells:summon_frostmaw.png)|
+| Summon Frostmaw |![](https://github.com/WinDanesz/mo-spells/blob/1.12.2/src/main/resources/assets/mospells/textures/spells/summon_frostmaw.png)|
 |---|---|
 | Tier | Master |
 | Element | Ice |
