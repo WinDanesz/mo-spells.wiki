@@ -13,3 +13,4 @@
 _Cold wind emanates from the caster's wand in all directions, pushing mobs away and chilling them._
 ## Trivia
 * Winds of Winter doesn't do any damage by default, but a certain artefact can amplify its strength to damage enemies.
+* A certain artefact can summon a single burst of Wind when the caster hits an enemy with an ice wand
