@@ -13,4 +13,4 @@
 _Conjures a levitating pillar under the player if the player stands stone or dirt. The pillar disappears after 60 seconds._
 
 ## Trivia
-* With a certain amulet added by Mo' Spells, you can shoot the pillar as a projectile, using the Lesser Geomancy spell, or you can use the pillar to short distance levitation if you are standing on top of it while you cast Lesser Geomancy.
+* With a certain amulet added by Mo' Spells, you can shoot the pillar as a projectile using the Lesser Geomancy spell: if you are standing on top of it, you can use this for a short distance levitation-traveling, or to attack mobs.
