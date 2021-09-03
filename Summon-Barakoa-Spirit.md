@@ -12,4 +12,4 @@
 ## Description
 _Summons a Barakoa Spirit to fight for you. The spirit will disappear after 30 seconds or if it is killed._
 ## Trivia
-Barakoa spirits have the same stats as their living counterparts, except they can't drop any items or experience when slain.
+* Barakoa spirits have the same stats as their living counterparts, except they can't drop any items or experience when slain.
