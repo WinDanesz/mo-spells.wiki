@@ -17,4 +17,4 @@ There are currently 6 artefacts in Mo' Spells: 2 rings, 3 amulets and 1 charm.
 ### Rings
 | Icon | Name | Rarity | Effect description |
 |---|---|---|---|
-| Icon | Ring of Arctic Winds | Rare | Hitting a creature with an ice wand unleashes a cold wind blast, pushing nearby enemies away and chilling them |
+| ![](https://raw.githubusercontent.com/WinDanesz/mo-spells/1.12.2/src/main/resources/assets/mospells/textures/items/ring_wind_touch.png) | Ring of Arctic Winds | Rare | Hitting a creature with an ice wand unleashes a cold wind blast, pushing nearby enemies away and chilling them |
