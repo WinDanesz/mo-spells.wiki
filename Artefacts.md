@@ -1,0 +1,13 @@
+| Artefacts | |
+|---|---|
+| Craftable	|No|
+| Stackable	|No|
+| Creative Tab	|Wizard Gear|
+| Item ID	|mospells:[ring/amulet/charm]_[name]|
+| First appeared in|	Mo' Spells 1.0.0 |
+
+> When exploring a shrine, you may be lucky enough to uncover some kind of ancient magical artefact - an object capable of granting its wearer unique and powerful buffs and special powers.
+
+~ The Wizard's Handbook
+
+Mo' Spells currently adds 6 artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts) you can find artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
