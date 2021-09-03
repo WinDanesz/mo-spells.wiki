@@ -10,4 +10,4 @@
 | ID | `mospells:frozen_orb` |
 | First appeared in | Mo' Spells 1.0.0 |
 ## Description
-_Launches a large ice orb in the direction you are pointing which freezes enemies it passes through and deals devastating damage._
+_Launches a large ice orb in the direction the caster is pointing which freezes enemies it passes through and deals devastating damage._
