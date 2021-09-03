@@ -12,4 +12,4 @@
 ## Description
 _Creates a powerful stream of frost, damaging all enemies caught in the blast and freezing them solid over time._
 ## Trivia
-* A certain artefact can amplify Frost Breath to push away projectiles, turning the spell into a powerful defensive spell
+* A certain artefact can amplify Frost Breath to push away projectiles, turning Frost Breath into a powerful defensive spell
