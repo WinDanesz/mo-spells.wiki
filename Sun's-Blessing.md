@@ -11,5 +11,7 @@
 | First appeared in | Mo' Spell 1.0.0 |
 ## Description
 _Grants the Sun's Blessing to the targeted player._
+
+Players empowered by Heliomancy can call forth sun strikes and solar beams.
 ## Trivia
 * This spell can only be used to grant Heliomancy to others and cannot be self targeted
