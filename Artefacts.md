@@ -18,3 +18,10 @@ There are currently 6 artefacts in Mo' Spells: 2 rings, 3 amulets and 1 charm.
 | Icon | Name | Rarity | Effect description |
 |---|---|---|---|
 | ![](https://raw.githubusercontent.com/WinDanesz/mo-spells/1.12.2/src/main/resources/assets/mospells/textures/items/ring_wind_touch.png) | Ring of Arctic Winds | Rare | Hitting a creature with an ice wand unleashes a cold wind blast, pushing nearby enemies away and chilling them |
+| ![](https://raw.githubusercontent.com/WinDanesz/mo-spells/1.12.2/src/main/resources/assets/mospells/textures/items/ring_ice_crystal.png) | Ice Crystal Rings | Rare | The Frost Breath spell can blast away projectiles |
+
+### Amulets
+| Icon | Name | Rarity | Effect description |
+|---|---|---|---|
+| ![](https://raw.githubusercontent.com/WinDanesz/mo-spells/1.12.2/src/main/resources/assets/mospells/textures/items/amulet_earth.png) | Earthen Amulet | Epic | The Pillar spell summons a large earth pillar. Lesser Geomancy can manipulate large boulders and pillars |
+| ![](https://raw.githubusercontent.com/WinDanesz/mo-spells/1.12.2/src/main/resources/assets/mospells/textures/items/amulet_frostmaw.png) | Frostmaw Antler Collar | Epic | Grants 25% Ice spell potency. Casting an Ice spell grants a short Ice Shroud effect. You must slay a Frostmaw to make this artefact work for you |
