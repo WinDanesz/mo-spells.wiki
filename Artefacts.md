@@ -11,3 +11,10 @@
 ~ The Wizard's Handbook
 
 Mo' Spells currently adds 6 artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts#obtaining) you can find artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
+
+## List of Artefacts
+There are currently 6 artefacts in Mo' Spells: 2 rings, 3 amulets and 1 charm.
+### Rings
+| Icon | Name | Rarity | Effect description |
+|---|---|---|---|
+| Icon | Name | Rarity | Effect description |
