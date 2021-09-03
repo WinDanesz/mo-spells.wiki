@@ -8,8 +8,7 @@
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `mospells:summon_frostmaw` |
-| Metadata | 199 |
-| First appeared in | Wizardry 1.0.0 |
+| First appeared in | Mo' Spells 1.0.0 |
 ## Description
 _Summons a Frostmaw to fight for you. The Frostmaw will disappear after 1,5 minutes or if it is killed. This spell can only be used once a day._
 ### Trivia
