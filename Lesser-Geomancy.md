@@ -1,4 +1,4 @@
-| Lesser Geomancy |![](https://github.com/WinDanesz/mo-spells/blob/1.12.2/src/main/resources/assets/mospells/textures/spells/mospells:lesser_geomancy.png)|
+| Lesser Geomancy |![](https://github.com/WinDanesz/mo-spells/blob/1.12.2/src/main/resources/assets/mospells/textures/spells/lesser_geomancy.png)|
 |---|---|
 | Tier | Apprentice |
 | Element | Earth |
