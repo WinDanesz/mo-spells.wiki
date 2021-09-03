@@ -10,4 +10,4 @@
 
 ~ The Wizard's Handbook
 
-Mo' Spells currently adds 6 artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts) you can find artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
+Mo' Spells currently adds 6 artefacts. These items can be found [the same way](https://github.com/Electroblob77/Wizardry/wiki/Artefacts#obtaining) you can find artefacts in Wizardry. For more info about the artefact items, refer to [Electroblob's Wiki](https://github.com/Electroblob77/Wizardry/wiki/Artefacts).
