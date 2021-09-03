@@ -8,7 +8,6 @@
 | Cast by wizards | No |
 | Cast by dispensers | No |
 | ID | `mospells:lesser_geomancy` |
-| Metadata | 191 |
-| First appeared in | Wizardry 1.0.0 |
+| First appeared in | Mo' Spells 1.0.0 |
 ## Description
 _Targeting the ground creates a floating boulder. Re-casting the spell on the boulder shoots it as a projectile._
