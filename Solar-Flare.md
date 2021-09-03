@@ -1,6 +1,6 @@
 | Solar Flare |![](https://github.com/WinDanesz/mo-spells/blob/1.12.2/src/main/resources/assets/mospells/textures/spells/solar_flare.png)|
 |---|---|
-| Tier | Apprentice |
+| Tier | Advanced |
 | Element | Fire |
 | Type | Attack |
 | Mana Cost | 80 |
