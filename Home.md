@@ -7,7 +7,7 @@ This mod is a spell pack addon for Electroblob's Wizardry, adding spells and art
 
 Currently, this mod adds 17 new Mowzie's Mobs-themed spells and 6 artefacts.
 
-### > [List of Spells](Spells) < [List of Artefacts](Artefacts)
+### > [List of Spells](Spells) <     > [List of Artefacts](Artefacts) <
 
 ***
 
