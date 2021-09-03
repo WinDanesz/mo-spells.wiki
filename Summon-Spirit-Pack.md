@@ -1,4 +1,4 @@
-| Summon Spirit Pack |![](https://github.com/WinDanesz/mo-spells/blob/1.12.2/src/main/resources/assets/mospells/textures/spells/mospells:summon_spirit_pack.png)|
+| Summon Spirit Pack |![](https://github.com/WinDanesz/mo-spells/blob/1.12.2/src/main/resources/assets/mospells/textures/spells/summon_spirit_pack.png)|
 |---|---|
 | Tier | Advanced |
 | Element | Earth |
