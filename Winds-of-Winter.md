@@ -11,3 +11,5 @@
 | First appeared in | Mo' Spells 1.0.0 |
 ## Description
 _Cold wind emanates from the caster's wand in all directions, pushing mobs away and chilling them._
+## Trivia
+* Winds of Winter doesn't do any damage by default, but a certain artefact can amplify its strength to damage enemies.
